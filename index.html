@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ruang Belajar Mahasiswa - tempat belajar keterampilan akademik, literasi digital, dan pengembangan diri.">
+  <title>Ruang Belajar Mahasiswa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Ruang Belajar Mahasiswa">
+        <span class="brand-icon">RB</span>
+        <span>Ruang Belajar<span class="brand-light"> Mahasiswa</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#materi">Materi Belajar</a>
+        <a href="#artikel">Artikel & Tips</a>
+        <a href="#latihan">Latihan & Unduhan</a>
+        <a href="#kontak" class="nav-contact">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> TEMAN BELAJAR KULIAH</span>
+          <h1>Belajar lebih terarah,<br><span>berkembang tanpa batas.</span></h1>
+          <p>Tempat belajar tambahan bagi mahasiswa untuk meningkatkan keterampilan akademik, literasi digital, dan pengembangan diri secara mandiri.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#materi">Mulai Belajar <span>→</span></a>
+            <a class="btn btn-secondary" href="#tentang">Kenali Website</a>
+          </div>
+          <div class="hero-note"><span class="note-check">✓</span> Materi ringkas · Gratis · Bisa diakses kapan saja</div>
+        </div>
+        <div class="hero-art">
+          <div class="art-glow"></div>
+          <div class="book-card">
+            <div class="book-top"><span>✦</span><span>RUANG BELAJAR</span></div>
+            <div class="book-illustration"><div class="book book-one"></div><div class="book book-two"></div><div class="book book-three"></div><div class="plant">✳</div></div>
+            <div class="book-caption"><strong>Mulai dari hal kecil.</strong><br><span>Konsisten adalah kunci berkembang.</span></div>
+          </div>
+          <div class="float-tag tag-one">✎ Catat ide terbaikmu</div>
+          <div class="float-tag tag-two">✦ Keep learning!</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-stats">
+      <div class="container stats-grid">
+        <div><strong>03</strong><span>Kategori belajar</span></div>
+        <div><strong>06</strong><span>Menu utama</span></div>
+        <div><strong>∞</strong><span>Kesempatan berkembang</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="tentang">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">TENTANG WEBSITE</span>
+          <h2>Belajar mandiri jadi<br><span>lebih mudah.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p><b>Ruang Belajar Mahasiswa</b> adalah website edukasi yang menyediakan materi keterampilan belajar untuk mahasiswa. Setiap topik disajikan dengan bahasa sederhana, contoh, dan poin penting agar mudah dipahami dan diingat.</p>
+          <p>Website ini dirancang sebagai sumber belajar tambahan yang dapat dibuka melalui HP maupun laptop. Pengunjung dapat membaca materi, mempelajari tips, mengerjakan latihan, dan mengunduh template.</p>
+          <div class="profile-line"><span class="avatar">NF</span><span><b>Nadiya Firdaningrum</b><small>Teknik Sipil · Kelas R1</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="materi">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">MATERI BELAJAR</span><h2>Temukan topik yang<br><span>ingin kamu kuasai.</span></h2></div>
+          <p>Mulai dari keterampilan kuliah hingga kebiasaan digital yang lebih aman dan produktif.</p>
+        </div>
+        <div class="search-box"><span>⌕</span><input id="topicSearch" type="search" placeholder="Cari materi, contoh: referensi, keamanan akun..." aria-label="Cari materi"><kbd>SEARCH</kbd></div>
+        <div class="category-grid" id="categoryGrid">
+          <article class="category-card" data-search="akademik menulis ilmiah referensi presentasi makalah">
+            <div class="category-icon icon-blue">✍</div><span class="card-kicker">01 / AKADEMIK</span>
+            <h3>Keterampilan Akademik</h3>
+            <p>Bekal menyelesaikan tugas kuliah dengan lebih terstruktur dan bertanggung jawab.</p>
+            <ul><li>Menulis karya ilmiah</li><li>Mencari referensi tepercaya</li><li>Membuat presentasi</li></ul>
+            <button class="text-link detail-btn" data-topic="akademik">Pelajari materi <span>→</span></button>
+          </article>
+          <article class="category-card" data-search="literasi digital keamanan akun etika bermedia riset online internet">
+            <div class="category-icon icon-purple">⌘</div><span class="card-kicker">02 / DIGITAL</span>
+            <h3>Literasi Digital</h3>
+            <p>Gunakan teknologi dan internet secara aman, kritis, dan bertanggung jawab.</p>
+            <ul><li>Keamanan akun</li><li>Etika bermedia</li><li>Dasar riset online</li></ul>
+            <button class="text-link detail-btn" data-topic="digital">Pelajari materi <span>→</span></button>
+          </article>
+          <article class="category-card" data-search="pengembangan diri manajemen waktu kebiasaan belajar produktivitas">
+            <div class="category-icon icon-orange">◷</div><span class="card-kicker">03 / DIRI</span>
+            <h3>Pengembangan Diri</h3>
+            <p>Bangun rutinitas belajar yang sehat, konsisten, dan sesuai prioritas.</p>
+            <ul><li>Manajemen waktu</li><li>Kebiasaan belajar</li><li>Menentukan prioritas</li></ul>
+            <button class="text-link detail-btn" data-topic="diri">Pelajari materi <span>→</span></button>
+          </article>
+        </div>
+        <p class="empty-state" id="emptyState" hidden>Materi belum ditemukan. Coba kata kunci lainnya.</p>
+        <div class="lesson-panel" id="lessonPanel" hidden>
+          <button class="close-panel" id="closePanel" aria-label="Tutup">×</button>
+          <span class="eyebrow">RINGKASAN MATERI</span><h3 id="lessonTitle"></h3><div id="lessonContent"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="artikel">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">ARTIKEL & TIPS</span><h2>Ide sederhana untuk<br><span>belajar lebih baik.</span></h2></div>
+          <p>Bacaan singkat seputar tips belajar, manajemen waktu, dan teknologi.</p>
+        </div>
+        <div class="article-tools"><div class="filter-pills" id="articleFilters"><button class="pill active" data-filter="Semua">Semua</button><button class="pill" data-filter="Tips Belajar">Tips Belajar</button><button class="pill" data-filter="Manajemen Waktu">Manajemen Waktu</button><button class="pill" data-filter="Teknologi">Teknologi</button></div><input id="articleSearch" type="search" placeholder="Cari artikel..." aria-label="Cari artikel"></div>
+        <div class="article-grid" id="articleGrid">
+          <article class="article-card" data-category="Tips Belajar" data-title="Cara membuat catatan kuliah yang efektif">
+            <div class="article-art art-notes"><span>✎</span><small>STUDY SMARTER</small></div><div class="article-body"><span class="article-category">TIPS BELAJAR</span><h3>Cara membuat catatan kuliah yang efektif</h3><p>Susun catatan agar lebih mudah dibaca kembali dan membantu memahami materi.</p><button class="text-link article-open" data-article="catatan">Baca ringkasan <span>→</span></button></div>
+          </article>
+          <article class="article-card" data-category="Manajemen Waktu" data-title="Mengatur waktu kuliah dan aktivitas">
+            <div class="article-art art-time"><span>◷</span><small>MAKE IT COUNT</small></div><div class="article-body"><span class="article-category">MANAJEMEN WAKTU</span><h3>Mengatur waktu kuliah dan aktivitas</h3><p>Kenali prioritas dan buat jadwal realistis agar kegiatan lebih terarah.</p><button class="text-link article-open" data-article="waktu">Baca ringkasan <span>→</span></button></div>
+          </article>
+          <article class="article-card" data-category="Teknologi" data-title="Tips menjaga keamanan akun digital">
+            <div class="article-art art-tech"><span>⌑</span><small>STAY SECURE</small></div><div class="article-body"><span class="article-category">TEKNOLOGI</span><h3>Tips menjaga keamanan akun digital</h3><p>Kebiasaan sederhana untuk menjaga akun dan informasi pribadi saat online.</p><button class="text-link article-open" data-article="aman">Baca ringkasan <span>→</span></button></div>
+          </article>
+        </div>
+        <div class="lesson-panel article-panel" id="articlePanel" hidden><button class="close-panel" id="closeArticle" aria-label="Tutup">×</button><span class="eyebrow">ARTIKEL PILIHAN</span><h3 id="articleTitle"></h3><div id="articleContent"></div></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="latihan">
+      <div class="container practice-grid">
+        <div><span class="eyebrow">LATIHAN & UNDUHAN</span><h2>Uji pemahaman,<br><span>siapkan kebutuhanmu.</span></h2><p class="section-lead">Coba latihan singkat berikut, lalu unduh template yang dapat membantu kegiatan kuliah.</p>
+          <div class="download-list">
+            <a href="downloads/jadwal-belajar.csv" download><span class="download-icon">▦</span><span><b>Template jadwal belajar</b><small>File CSV · dapat dibuka di Excel</small></span><span class="download-arrow">↓</span></a>
+            <a href="downloads/template-makalah.txt" download><span class="download-icon">▤</span><span><b>Kerangka template makalah</b><small>File TXT · dapat disalin ke Word</small></span><span class="download-arrow">↓</span></a>
+            <a href="downloads/catatan-kuliah.txt" download><span class="download-icon">▧</span><span><b>Template catatan kuliah</b><small>File TXT · siap digunakan</small></span><span class="download-arrow">↓</span></a>
+          </div>
+        </div>
+        <div class="quiz-card">
+          <div class="quiz-top"><span>✦ LATIHAN MANDIRI</span><span id="quizProgress">1 / 3</span></div>
+          <h3 id="questionText">Apa tujuan utama mencantumkan sumber dalam tulisan ilmiah?</h3>
+          <div class="answer-list" id="answerList"></div>
+          <div class="quiz-footer"><span id="quizFeedback">Pilih satu jawaban yang paling tepat.</span><button class="btn btn-primary btn-small" id="nextQuestion" disabled>Selanjutnya →</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="kontak">
+      <div class="container contact-grid">
+        <div><span class="eyebrow">KONTAK</span><h2>Punya saran atau<br><span>ide materi baru?</span></h2><p class="section-lead">Ruang Belajar Mahasiswa terbuka untuk masukan agar materi yang tersedia semakin bermanfaat.</p><div class="contact-note"><span>✉</span><div><b>Email pengelola</b><small>2511102443054@umkt.ac.id</small></div></div>
+          <a class="contact-note whatsapp-link" href="https://wa.me/6281345048217" target="_blank" rel="noopener noreferrer"><span>☎</span><div><b>WhatsApp pengelola</b><small>0813-4504-8217 · Hubungi melalui WhatsApp</small></div></a></div>
+        <form class="contact-form" id="contactForm">
+          <label for="senderName">Nama</label><input id="senderName" required placeholder="Masukkan nama kamu">
+          <label for="senderEmail">Email</label><input id="senderEmail" type="email" required placeholder="nama@email.com">
+          <label for="senderMessage">Saran / permintaan materi</label><textarea id="senderMessage" rows="4" required placeholder="Tuliskan pesan atau materi yang kamu butuhkan..."></textarea>
+          <button class="btn btn-primary" type="submit">Siapkan pesan <span>→</span></button>
+          <p class="form-hint">Catatan: alamat email pengelola perlu diatur pada file <code>script.js</code>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-icon">RB</span><span>Ruang Belajar<span class="brand-light"> Mahasiswa</span></span></a><p>Tempat bertumbuh melalui belajar mandiri.</p><a href="#home" class="back-top">Kembali ke atas ↑</a></div>
+    <div class="container footer-bottom"><span>© 2026 Ruang Belajar Mahasiswa</span><span>Dibuat untuk mendukung perjalanan belajar mahasiswa.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
